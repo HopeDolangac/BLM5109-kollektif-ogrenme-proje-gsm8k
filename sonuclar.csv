@@ -1,0 +1,19 @@
+deney,egitim_verisi,epoch,seed,dogrulama_dogruluk,test_dogruluk
+D1,3.000 orijinal,3,42,44.2,42.4
+D1,3.000 orijinal,3,43,39.8,40.4
+D1,3.000 orijinal,3,44,41.0,43.0
+D2,3.000 orijinal,6,42,37.2,38.8
+D2,3.000 orijinal,6,43,38.6,38.2
+D2,3.000 orijinal,6,44,37.2,40.0
+D3,3.000 orijinal + 1.500 1'li,3,42,45.6,44.6
+D3,3.000 orijinal + 1.500 1'li,3,43,43.6,41.6
+D3,3.000 orijinal + 1.500 1'li,3,44,44.0,39.6
+D4,3.000 orijinal + 1.500 2'li,3,42,42.6,44.2
+D4,3.000 orijinal + 1.500 2'li,3,43,41.6,46.2
+D4,3.000 orijinal + 1.500 2'li,3,44,45.0,44.0
+D5,3.000 orijinal + 1.500 3'lü,3,42,43.8,45.2
+D5,3.000 orijinal + 1.500 3'lü,3,43,43.2,43.6
+D5,3.000 orijinal + 1.500 3'lü,3,44,40.0,47.2
+D6,3.000 orijinal + 4.500 (hepsi),3,42,45.8,44.2
+D6,3.000 orijinal + 4.500 (hepsi),3,43,43.8,44.2
+D6,3.000 orijinal + 4.500 (hepsi),3,44,49.0,45.4

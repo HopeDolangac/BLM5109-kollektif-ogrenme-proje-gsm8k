@@ -1,0 +1,6 @@
+# Word dosyalari ve gecici dosyalar
+*.doc
+*.docx
+~$*
+.ipynb_checkpoints/
+05_tam_test.ipynb
