@@ -53,3 +53,15 @@ Notebook'lar Google Colab'da (L4 GPU) sırayla çalıştırılır. Ara sonuçlar
 | [04_egitim_sentetik.ipynb](04_egitim_sentetik.ipynb) | Orijinal + sentetik eğitim (D3-D6), üç seed ve karşılaştırma |
 
 `gemma-2-2b` için Hugging Face'te lisans kabul edilmeli ve token, Colab gizli anahtarlarına `HF_TOKEN` adıyla eklenmelidir.
+
+## Sentetik veri
+
+Filtrelerden geçen sorular [data/synthetic](data/synthetic) klasöründedir. Eğitimde her yöntemden 1.500 soru kullanıldı.
+
+| Dosya | Yöntem | Soru sayısı |
+|---|---|---|
+| [1li.json](data/synthetic/1li.json) | 1'li | 1.818 |
+| [2li.json](data/synthetic/2li.json) | 2'li | 1.561 |
+| [3lu.json](data/synthetic/3lu.json) | 3'lü | 1.586 |
+
+Her soruda `question`, `answer` ve üretildiği eğitim sorularının numaraları (`sources`) bulunur.
